@@ -1,0 +1,51 @@
+			Call graph
+
+
+granularity: each sample hit covers 4 byte(s) for 100.00% of 0.01 seconds
+
+index % time    self  children    called     name
+                             1536490             list_merge_int [1]
+                0.01    0.00   99999/99999       list_mergesort_int [2]
+[1]    100.0    0.01    0.00   99999+1536490 list_merge_int [1]
+                             1536490             list_merge_int [1]
+-----------------------------------------------
+                              199998             list_mergesort_int [2]
+                0.00    0.01       1/1           main [3]
+[2]    100.0    0.00    0.01       1+199998  list_mergesort_int [2]
+                0.01    0.00   99999/99999       list_merge_int [1]
+                0.00    0.00   99999/99999       list_split_int [4]
+                              199998             list_mergesort_int [2]
+-----------------------------------------------
+                                                 <spontaneous>
+[3]    100.0    0.00    0.01                 main [3]
+                0.00    0.01       1/1           list_mergesort_int [2]
+                0.00    0.00       1/1           read_int_list_from_file [7]
+                0.00    0.00       1/1           is_sorted_int_list [6]
+                0.00    0.00       1/1           write_file_header_and_sequence_int_list [9]
+                0.00    0.00       1/1           free_int_list [5]
+-----------------------------------------------
+                0.00    0.00   99999/99999       list_mergesort_int [2]
+[4]      0.0    0.00    0.00   99999         list_split_int [4]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[5]      0.0    0.00    0.00       1         free_int_list [5]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[6]      0.0    0.00    0.00       1         is_sorted_int_list [6]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[7]      0.0    0.00    0.00       1         read_int_list_from_file [7]
+                0.00    0.00       1/1           read_size_from_file [8]
+-----------------------------------------------
+                0.00    0.00       1/1           read_int_list_from_file [7]
+[8]      0.0    0.00    0.00       1         read_size_from_file [8]
+-----------------------------------------------
+                0.00    0.00       1/1           main [3]
+[9]      0.0    0.00    0.00       1         write_file_header_and_sequence_int_list [9]
+-----------------------------------------------
+
+Index by function name
+
+   [5] free_int_list           [2] list_mergesort_int      [8] read_size_from_file (code.c)
+   [6] is_sorted_int_list      [4] list_split_int (code.c) [9] write_file_header_and_sequence_int_list (code.c)
+   [1] list_merge_int (code.c) [7] read_int_list_from_file

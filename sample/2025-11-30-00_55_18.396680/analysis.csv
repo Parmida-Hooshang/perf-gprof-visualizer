@@ -1,0 +1,4 @@
+sample time, cycles, frequency, instructions, IPC, cache references, cache misses, miss percentage, branch instructions, branch misses, branch miss prediction percentage, faults, context switches, LLC load misses, LLC store misses, dTLB load misses, dTLB store misses, elapsed time, CPU time, I/O time,
+parameter set #1, 140'629'072, 1.769GHz, 253'901'904, 1.81, 1'686'436, 188'140, 11.16%, 51'963'745, 1'298'415, 2.50%, 1'624, 1, 25'241, 43'628, 13'279, 13'263, 0.080161498, 0.072056000, 0.008006000, 
+parameter set #1, 132'478'129, 1.971GHz, 252'530'734, 1.91, 1'872'884, 160'571, 8.57%, 51'645'362, 1'288'949, 2.50%, 1'623, 1, 7'797, 45'896, 12'493, 11'073, 0.067957486, 0.060088000, 0.007880000, 
+parameter set #1, 136'059'341, 1.645GHz, 253'886'986, 1.87, 1'841'512, 222'649, 12.09%, 51'129'965, 1'346'969, 2.63%, 1'623, 3, 13'206, 42'051, 11'938, 13'758, 0.083659264, 0.075661000, 0.007964000, 
